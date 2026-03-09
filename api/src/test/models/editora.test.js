@@ -1,5 +1,5 @@
 import { jest } from "@jest/globals";
-import Editora from "../models/editora.js";
+import Editora from "../../models/editora.js";
 
 describe("Testando o modelo editora", () => {
   const objetoEditora = {
